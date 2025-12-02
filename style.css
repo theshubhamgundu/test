@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8fb;
+    margin: 0;
+    padding: 0;
+}
+#app {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 32px 24px;
+}
+h1, h2, h3 {
+    color: #2a3d4d;
+}
+button {
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 16px;
+}
+button:disabled {
+    background: #b0bec5;
+    cursor: not-allowed;
+}
+.options {
+    margin: 24px 0;
+}
+.option {
+    display: block;
+    margin-bottom: 12px;
+    padding: 10px 16px;
+    border: 1px solid #cfd8dc;
+    border-radius: 4px;
+    background: #f9fafb;
+    cursor: pointer;
+    transition: background 0.2s, border 0.2s;
+}
+.option.selected {
+    background: #e3f2fd;
+    border-color: #1976d2;
+}
+.result-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 24px;
+}
+.result-table th, .result-table td {
+    border: 1px solid #cfd8dc;
+    padding: 8px 12px;
+    text-align: left;
+}
+.result-table th {
+    background: #e3f2fd;
+}
+.score {
+    font-size: 1.2rem;
+    margin-top: 20px;
+    color: #388e3c;
+    font-weight: bold;
+}
