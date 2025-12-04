@@ -66,8 +66,6 @@ const questions = [
   { subject: "Physics", text: "Lens formula is:", options: ["1/f = 1/u + 1/v", "1/f = 1/u – 1/v", "f = u + v", "f = uv"], answer: 0 },
   { subject: "Physics", text: "Concave mirror is used in:", options: ["Rear-view mirrors", "Street lights", "Solar cookers", "Spectacles"], answer: 2 },
   { subject: "Physics", text: "When light travels from denser to rarer medium:", options: ["Bends towards normal", "Bends away from normal", "No bending", "Speed decreases"], answer: 1 },
-<<<<<<< HEAD
-=======
 
   // History Questions (1-25)
   { subject: "History", text: "The Non-Cooperation Movement was launched in which year?", options: ["1919", "1920", "1922", "1930"], answer: 1 },
@@ -174,23 +172,11 @@ const questions = [
   { subject: "Political Science", text: "Equal representation in Panchayats for women is:", options: ["10%", "20%", "33%", "50%"], answer: 2 },
   { subject: "Political Science", text: "Democracy resolves conflicts through:", options: ["Military action", "Negotiation", "Dictatorship", "Coercion"], answer: 1 },
   { subject: "Political Science", text: "The success of democracy depends on:", options: ["Active citizens", "Monarchs", "Armies", "Single-party rule"], answer: 0 },
->>>>>>> 4215df3 (updated)
 ];
 
 let userName = "";
 let userAnswers = [];
 let current = 0;
-<<<<<<< HEAD
-
-const app = document.getElementById("app");
-
-function renderNameForm() {
-  app.innerHTML = `
-    <h1>Science MCQ Test</h1>
-    <form id="nameForm">
-      <label for="name">Enter your name:</label><br>
-      <input type="text" id="name" name="name" required style="padding:8px; margin:16px 0; width:80%"><br>
-=======
 let currentSubject = "";
 
 // --- Tab Switching / Warning Variables ---
@@ -235,18 +221,12 @@ function renderNameForm() {
         <option value="Economics">Economics</option>
       </select><br>
       
->>>>>>> 4215df3 (updated)
       <button type="submit">Start Test</button>
     </form>
   `;
   document.getElementById("nameForm").onsubmit = function(e) {
     e.preventDefault();
     userName = document.getElementById("name").value.trim();
-<<<<<<< HEAD
-    if (userName) {
-      current = 0;
-      userAnswers = [];
-=======
     const selectedSubject = document.getElementById("subject").value;
     if (userName && selectedSubject) {
       current = 0;
@@ -258,19 +238,12 @@ function renderNameForm() {
       testActive = true;
       document.addEventListener("visibilitychange", handleVisibilityChange);
       
->>>>>>> 4215df3 (updated)
       renderQuestion();
     }
   };
 }
 
 function renderQuestion() {
-<<<<<<< HEAD
-  const q = questions[current];
-  app.innerHTML = `
-    <h2>Question ${current + 1} of ${questions.length}</h2>
-    <h3>${q.subject}</h3>
-=======
   const subjectQuestions = questions.filter(q => q.subject === currentSubject);
   if (current >= subjectQuestions.length) {
     renderResults();
@@ -280,7 +253,6 @@ function renderQuestion() {
   const q = subjectQuestions[current];
   app.innerHTML = `
     <h2>${currentSubject} - Question ${current + 1} of ${subjectQuestions.length}</h2>
->>>>>>> 4215df3 (updated)
     <div style="margin: 12px 0 24px 0; font-size:1.1rem;">${q.text}</div>
     <div class="options">
       ${q.options.map((opt, i) => `
@@ -290,64 +262,6 @@ function renderQuestion() {
         </label>
       `).join('')}
     </div>
-<<<<<<< HEAD
-    <button id="nextBtn" ${typeof userAnswers[current] === 'undefined' ? 'disabled' : ''}>${current === questions.length - 1 ? 'Finish' : 'Next'}</button>
-  `;
-  document.querySelectorAll('input[name="option"]').forEach(input => {
-    input.onchange = function() {
-      userAnswers[current] = parseInt(this.value);
-      renderQuestion();
-    };
-  });
-  document.getElementById("nextBtn").onclick = function() {
-    if (typeof userAnswers[current] !== 'undefined') {
-      if (current < questions.length - 1) {
-        current++;
-        renderQuestion();
-      } else {
-        renderResults();
-      }
-    }
-  };
-}
-
-function renderResults() {
-  // Calculate score by subject
-  const subjects = {};
-  let totalScore = 0;
-  questions.forEach((q, i) => {
-    if (!subjects[q.subject]) subjects[q.subject] = { total: 0, correct: 0, details: [] };
-    subjects[q.subject].total++;
-    const correct = userAnswers[i] === q.answer;
-    if (correct) totalScore++;
-    if (correct) subjects[q.subject].correct++;
-    subjects[q.subject].details.push({
-      question: q.text,
-      user: typeof userAnswers[i] === 'number' ? q.options[userAnswers[i]] : 'No answer',
-      correct: q.options[q.answer],
-      isCorrect: correct
-    });
-  });
-  app.innerHTML = `
-    <h2>Results for ${userName}</h2>
-    <div class="score">Total Score: ${totalScore} / ${questions.length}</div>
-    ${Object.keys(subjects).map(subj => `
-      <h3>${subj}</h3>
-      <div>Score: ${subjects[subj].correct} / ${subjects[subj].total}</div>
-      <table class="result-table">
-        <tr><th>Question</th><th>Your Answer</th><th>Correct Answer</th><th>Result</th></tr>
-        ${subjects[subj].details.map(d => `
-          <tr>
-            <td>${d.question}</td>
-            <td>${d.user}</td>
-            <td>${d.correct}</td>
-            <td>${d.isCorrect ? '✔️' : '❌'}</td>
-          </tr>
-        `).join('')}
-      </table>
-    `).join('')}
-    <button onclick="location.reload()">Restart</button>
-=======
     <div style="margin-top:20px;">
       ${current > 0 ? '<button id="prevBtn" style="margin-right:10px;">Previous</button>' : ''}
       <button id="nextBtn" ${typeof userAnswers[current] === 'undefined' ? 'disabled' : ''}>
@@ -421,13 +335,8 @@ function renderResults() {
     </div>
     
     <button onclick="location.reload()">Take Another Test</button>
->>>>>>> 4215df3 (updated)
   `;
 }
 
 // Start the app
-<<<<<<< HEAD
 renderNameForm();
-=======
-renderNameForm();
->>>>>>> 4215df3 (updated)
