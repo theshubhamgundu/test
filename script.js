@@ -66,11 +66,121 @@ const questions = [
   { subject: "Physics", text: "Lens formula is:", options: ["1/f = 1/u + 1/v", "1/f = 1/u – 1/v", "f = u + v", "f = uv"], answer: 0 },
   { subject: "Physics", text: "Concave mirror is used in:", options: ["Rear-view mirrors", "Street lights", "Solar cookers", "Spectacles"], answer: 2 },
   { subject: "Physics", text: "When light travels from denser to rarer medium:", options: ["Bends towards normal", "Bends away from normal", "No bending", "Speed decreases"], answer: 1 },
+<<<<<<< HEAD
+=======
+
+  // History Questions (1-25)
+  { subject: "History", text: "The Non-Cooperation Movement was launched in which year?", options: ["1919", "1920", "1922", "1930"], answer: 1 },
+  { subject: "History", text: "Who wrote Hind Swaraj?", options: ["Mahatma Gandhi", "Jawaharlal Nehru", "Subhash Bose", "Bal Gangadhar Tilak"], answer: 0 },
+  { subject: "History", text: "The Rowlatt Act aimed to __________.", options: ["Introduce reforms", "Detain political prisoners without trial", "Provide self-rule", "Reduce taxes"], answer: 1 },
+  { subject: "History", text: "Jallianwala Bagh massacre took place in:", options: ["Amritsar", "Lahore", "Delhi", "Lucknow"], answer: 0 },
+  { subject: "History", text: "The Khilafat Movement was started to support which country?", options: ["Iran", "Iraq", "Turkey", "Egypt"], answer: 2 },
+  { subject: "History", text: "The Civil Disobedience Movement began with the:", options: ["Quit India call", "Swadeshi movement", "Dandi March", "Lucknow Pact"], answer: 2 },
+  { subject: "History", text: "The Salt March covered a distance of approximately:", options: ["240 miles", "390 km", "200 miles", "Both a & b"], answer: 3 },
+  { subject: "History", text: "The Simon Commission was boycotted because:", options: ["It did not include Indians", "It increased taxes", "It arrested leaders", "None"], answer: 0 },
+  { subject: "History", text: "Who led the industrial workers' movement in Bombay during Non-Cooperation?", options: ["J. L. Nehru", "C. R. Das", "B. P. Wadia", "Abdul Ghaffar Khan"], answer: 2 },
+  { subject: "History", text: "Gandhi called off the Non-Cooperation Movement due to:", options: ["Chauri Chaura incident", "Simon boycott", "Communal riots", "Jallianwala Bagh"], answer: 0 },
+  { subject: "History", text: "Which of the following was a reason for the Great Depression?", options: ["Low agricultural production", "Overproduction", "High industrialization", "None"], answer: 1 },
+  { subject: "History", text: "Indentured labour was mainly employed in:", options: ["Europe", "China", "Plantations in colonies", "American industries"], answer: 2 },
+  { subject: "History", text: "The first world war led to:", options: ["Growth of local industries in India", "Decline of nationalism", "Expansion of British rule", "None"], answer: 0 },
+  { subject: "History", text: "Who described indentured labour as \"a new system of slavery\"?", options: ["Gandhi", "Nehru", "Naoroji", "Gokhale"], answer: 0 },
+  { subject: "History", text: "The Bretton Woods system was introduced in:", options: ["1919", "1944", "1950", "1960"], answer: 1 },
+  { subject: "History", text: "The IMF was set up to:", options: ["Finance wars", "Regulate international currency", "Provide employment", "Control global trade"], answer: 1 },
+  { subject: "History", text: "The Dandi March was from Sabarmati Ashram to:", options: ["Surat", "Dandi", "Porbandar", "Mumbai"], answer: 1 },
+  { subject: "History", text: "The idea of Satyagraha emphasized:", options: ["Violent resistance", "Passive resistance", "Truth and non-violence", "Military protest"], answer: 2 },
+  { subject: "History", text: "Which class joined CDM first?", options: ["Industrialists", "Peasants", "Students", "Workers"], answer: 1 },
+  { subject: "History", text: "Which region participated in CDM due to forest laws?", options: ["Andhra", "Odisha", "Madras", "Central Provinces"], answer: 3 },
+  { subject: "History", text: "The All India Congress session that approved CDM was held at:", options: ["Lahore", "Karachi", "Nagpur", "Calcutta"], answer: 1 },
+  { subject: "History", text: "During the First World War, which country became a creditor nation?", options: ["Britain", "USA", "Germany", "France"], answer: 1 },
+  { subject: "History", text: "The invention which boosted trade in the 19th century:", options: ["Steam engine", "Computer", "Airplane", "Internet"], answer: 0 },
+  { subject: "History", text: "Before colonization, which country was a major textile exporter?", options: ["Japan", "India", "USA", "Germany"], answer: 1 },
+  { subject: "History", text: "Which movement marked the first mass participation of women?", options: ["NCM", "CDM", "Quit India", "Swadeshi"], answer: 1 },
+
+  // Geography Questions (26-50)
+  { subject: "Geography", text: "Resources that can be renewed are called:", options: ["Abiotic", "Non-renewable", "Renewable", "Stock"], answer: 2 },
+  { subject: "Geography", text: "Soil formed by rivers is called:", options: ["Black soil", "Alluvial soil", "Red soil", "Laterite soil"], answer: 1 },
+  { subject: "Geography", text: "Which soil is suitable for cotton?", options: ["Black soil", "Red soil", "Alluvial", "Arid"], answer: 0 },
+  { subject: "Geography", text: "Laterite soil forms in:", options: ["Dry areas", "Heavy rainfall areas", "Snow areas", "River basins"], answer: 1 },
+  { subject: "Geography", text: "The largest producer of manganese in India:", options: ["Odisha", "MP", "Karnataka", "Jharkhand"], answer: 0 },
+  { subject: "Geography", text: "Petroleum is found mainly in:", options: ["Assam", "Gujarat", "Mumbai High", "All"], answer: 3 },
+  { subject: "Geography", text: "The cleanest fuel is:", options: ["Coal", "Diesel", "LPG", "Kerosene"], answer: 2 },
+  { subject: "Geography", text: "A non-metallic mineral:", options: ["Gold", "Coal", "Iron", "Copper"], answer: 1 },
+  { subject: "Geography", text: "The automobile industry is a:", options: ["Cottage industry", "Basic industry", "Footloose industry", "Large-scale industry"], answer: 3 },
+  { subject: "Geography", text: "The first modern cotton mill was set up in:", options: ["Kolkata", "Mumbai", "Ahmedabad", "Surat"], answer: 1 },
+  { subject: "Geography", text: "The Chotanagpur plateau is famous for:", options: ["Agriculture", "Minerals", "Fishing", "Tourism"], answer: 1 },
+  { subject: "Geography", text: "Aluminum is extracted from:", options: ["Hematite", "Bauxite", "Magnetite", "Chalcopyrite"], answer: 1 },
+  { subject: "Geography", text: "Main raw material for iron & steel industry:", options: ["Coal", "Limestone", "Iron ore", "All"], answer: 3 },
+  { subject: "Geography", text: "Which industry is called \"sunrise industry\"?", options: ["IT industry", "Textile", "Jute", "Iron and steel"], answer: 0 },
+  { subject: "Geography", text: "National Highway 44 connects:", options: ["Kashmir–Kanyakumari", "Delhi–Kolkata", "Jaipur–Agra", "Mumbai–Bengaluru"], answer: 0 },
+  { subject: "Geography", text: "The busiest port in India:", options: ["Chennai", "Mumbai", "Kolkata", "Kandla"], answer: 1 },
+  { subject: "Geography", text: "The oldest artificial port in India is:", options: ["Tuticorin", "Mumbai", "Chennai", "Visakhapatnam"], answer: 2 },
+  { subject: "Geography", text: "The lifeline of India's economy:", options: ["Industries", "Transport system", "Agriculture", "Minerals"], answer: 1 },
+  { subject: "Geography", text: "Which energy resource is exhaustible?", options: ["Solar", "Wind", "Natural gas", "Water"], answer: 2 },
+  { subject: "Geography", text: "The largest producer of wind energy:", options: ["Rajasthan", "Gujarat", "Tamil Nadu", "Maharashtra"], answer: 2 },
+  { subject: "Geography", text: "Iron ore with highest iron content:", options: ["Magnetite", "Hematite", "Limonite", "Siderite"], answer: 0 },
+  { subject: "Geography", text: "Red soil is rich in:", options: ["Iron", "Humus", "Lime", "Phosphorus"], answer: 0 },
+  { subject: "Geography", text: "The Golden Quadrilateral does NOT connect:", options: ["Delhi", "Kolkata", "Bengaluru", "Chennai"], answer: 2 },
+  { subject: "Geography", text: "Airways are important because:", options: ["Cheapest", "Fastest", "Good for heavy goods", "None"], answer: 1 },
+  { subject: "Geography", text: "Jute mills are concentrated in:", options: ["Tamil Nadu", "Gujarat", "West Bengal", "Odisha"], answer: 2 },
+  // Economics Questions (76-100)
+  { subject: "Economics", text: "Per capita income =", options: ["Total income × Population", "Total income ÷ Population", "Population ÷ Income", "None"], answer: 1 },
+  { subject: "Economics", text: "HDI stands for:", options: ["Human Development Index", "Human Data Indicator", "High Development Institute", "None"], answer: 0 },
+  { subject: "Economics", text: "Money is accepted because:", options: ["It has no value", "No guarantee", "It is authorized by govt", "People fear it"], answer: 2 },
+  { subject: "Economics", text: "Which is NOT a component of HDI?", options: ["Health", "Education", "Per capita income", "Military strength"], answer: 3 },
+  { subject: "Economics", text: "Credit refers to:", options: ["Depositing money", "Giving or receiving loans", "Paying taxes", "Investment only"], answer: 1 },
+  { subject: "Economics", text: "The main source of credit for rural households is:", options: ["Banks", "Moneylenders", "Cooperatives", "SHGs"], answer: 1 },
+  { subject: "Economics", text: "Which is a formal source of credit?", options: ["Traders", "Banks", "Relatives", "Moneylenders"], answer: 1 },
+  { subject: "Economics", text: "Informal lenders charge:", options: ["High interest", "Low interest", "No interest", "Subsidy"], answer: 0 },
+  { subject: "Economics", text: "Development is:", options: ["Same for all", "Different for different people", "Only income-based", "Only economic"], answer: 1 },
+  { subject: "Economics", text: "Literacy rate indicates:", options: ["Economic progress", "Educational level", "Industrial growth", "Military strength"], answer: 1 },
+  { subject: "Economics", text: "A characteristic of money:", options: ["Perishable", "Medium of exchange", "Difficult to carry", "Useless"], answer: 1 },
+  { subject: "Economics", text: "Collateral is:", options: ["Profit", "Deposit requirement", "Security against loan", "Interest"], answer: 2 },
+  { subject: "Economics", text: "Higher income means:", options: ["Higher development", "Always higher happiness", "Only economic growth", "Not necessarily development"], answer: 3 },
+  { subject: "Economics", text: "SHGs mainly help:", options: ["Industrialists", "Farmers", "Women", "Teachers"], answer: 2 },
+  { subject: "Economics", text: "Bank loans require:", options: ["No documents", "Collateral", "High interest", "None"], answer: 1 },
+  { subject: "Economics", text: "Sustainable development means:", options: ["Using all resources now", "Saving resources for future", "Ignoring pollution", "Reducing income"], answer: 1 },
+  { subject: "Economics", text: "The basic unit of comparison of development:", options: ["GDP", "PCI (Per Capita Income)", "Total population", "Imports"], answer: 1 },
+  { subject: "Economics", text: "Barter system failed because:", options: ["Double coincidence needed", "Too much money", "Govt banned", "Industrial revolution"], answer: 0 },
+  { subject: "Economics", text: "Formal sector interest rates are:", options: ["Lower", "Higher", "Same as informal", "None"], answer: 0 },
+  { subject: "Economics", text: "Which state has highest HDI (as per general CBSE data)?", options: ["Kerala", "Bihar", "Rajasthan", "UP"], answer: 0 },
+  { subject: "Economics", text: "Money reduces:", options: ["Trade", "Economic activities", "Need for double coincidence", "Inflation"], answer: 2 },
+  { subject: "Economics", text: "Which indicator best shows quality of life?", options: ["Income", "Health & education", "Tax", "None"], answer: 1 },
+  { subject: "Economics", text: "A loan that causes a farmer to lose his land is called:", options: ["Productive credit", "Debt-trap", "Investment", "Subsidy"], answer: 1 },
+  { subject: "Economics", text: "Credit is helpful when:", options: ["Used for productive purposes", "Used for celebrations", "Used for consumption", "Not repaid"], answer: 0 },
+  { subject: "Economics", text: "Money includes:", options: ["Currency notes", "Deposits", "Both a & b", "None"], answer: 2 },
+  // Political Science Questions (51-75)
+  { subject: "Political Science", text: "The term patriarchy refers to:", options: ["Rule by priests", "Rule by men", "Rule by women", "Rule by caste"], answer: 1 },
+  { subject: "Political Science", text: "Communalism means:", options: ["Considering religion superior", "Considering caste superior", "Gender equality", "Cultural harmony"], answer: 0 },
+  { subject: "Political Science", text: "The Constitution prohibits discrimination on:", options: ["Caste", "Religion", "Gender", "All"], answer: 3 },
+  { subject: "Political Science", text: "Equal wages for men and women is ensured by:", options: ["Right to equality", "Right to freedom", "Right against exploitation", "DPSP"], answer: 0 },
+  { subject: "Political Science", text: "Caste hierarchy means:", options: ["Equal status for all", "Social stratification", "No discrimination", "Democracy"], answer: 1 },
+  { subject: "Political Science", text: "Secularism means:", options: ["Favoring one religion", "Making religion compulsory", "Treating all religions equally", "Abolishing religion"], answer: 2 },
+  { subject: "Political Science", text: "Women's political representation in India is about:", options: ["50%", "1%", "14%", "25%"], answer: 2 },
+  { subject: "Political Science", text: "Democracy is based on:", options: ["Equality", "Inequality", "Dictatorship", "Military rule"], answer: 0 },
+  { subject: "Political Science", text: "Democracy ensures:", options: ["Economic growth only", "Political equality", "Monarchy", "None"], answer: 1 },
+  { subject: "Political Science", text: "One major outcome of democracy is:", options: ["Social divisions", "Higher income always", "Responsive government", "Instability"], answer: 2 },
+  { subject: "Political Science", text: "A democracy must provide:", options: ["Free competition", "Free and fair elections", "Monarchy", "Military rule"], answer: 1 },
+  { subject: "Political Science", text: "Democracy is better because it:", options: ["Guarantees majoritarianism", "Protects rights", "Always provides economic growth", "Removes inequality"], answer: 1 },
+  { subject: "Political Science", text: "Which is NOT an outcome of democracy?:", options: ["Accountable govt", "Reduction of conflict", "Perfect equality", "Transparency"], answer: 2 },
+  { subject: "Political Science", text: "Caste inequalities have reduced due to:", options: ["Urbanization", "Education", "Economic development", "All"], answer: 3 },
+  { subject: "Political Science", text: "Communal politics is based on:", options: ["Tolerance", "Religious prejudice", "Secularism", "Equality"], answer: 1 },
+  { subject: "Political Science", text: "Democracy improves:", options: ["Quality of decision making", "Dictatorship", "Secrecy", "War"], answer: 0 },
+  { subject: "Political Science", text: "Which is NOT a feature of democracy?", options: ["Free elections", "Rule of law", "One-party rule", "Accountability"], answer: 2 },
+  { subject: "Political Science", text: "Gender division is based on:", options: ["Biological differences", "Social expectations", "Religious beliefs", "All"], answer: 1 },
+  { subject: "Political Science", text: "Religious differences become communal when:", options: ["Expressed peacefully", "Used politically", "Celebrated culturally", "Practiced personally"], answer: 1 },
+  { subject: "Political Science", text: "Democracy allows people to:", options: ["Choose rulers", "Have no freedom", "Depend on kings", "Have censorship"], answer: 0 },
+  { subject: "Political Science", text: "A good democracy must:", options: ["Reduce poverty immediately", "Strengthen dignity of citizens", "Increase inequality", "Promote war"], answer: 1 },
+  { subject: "Political Science", text: "Which system discriminates the least?", options: ["Caste system", "Patriarchy", "Democracy", "Communalism"], answer: 2 },
+  { subject: "Political Science", text: "Equal representation in Panchayats for women is:", options: ["10%", "20%", "33%", "50%"], answer: 2 },
+  { subject: "Political Science", text: "Democracy resolves conflicts through:", options: ["Military action", "Negotiation", "Dictatorship", "Coercion"], answer: 1 },
+  { subject: "Political Science", text: "The success of democracy depends on:", options: ["Active citizens", "Monarchs", "Armies", "Single-party rule"], answer: 0 },
+>>>>>>> 4215df3 (updated)
 ];
 
 let userName = "";
 let userAnswers = [];
 let current = 0;
+<<<<<<< HEAD
 
 const app = document.getElementById("app");
 
@@ -80,25 +190,97 @@ function renderNameForm() {
     <form id="nameForm">
       <label for="name">Enter your name:</label><br>
       <input type="text" id="name" name="name" required style="padding:8px; margin:16px 0; width:80%"><br>
+=======
+let currentSubject = "";
+
+// --- Tab Switching / Warning Variables ---
+let warningCount = 0;
+let testActive = false;
+const MAX_WARNINGS = 3;
+
+const app = document.getElementById("app");
+
+// --- Tab Switching Detection Logic ---
+function handleVisibilityChange() {
+  if (document.hidden && testActive) {
+    warningCount++;
+    
+    if (warningCount >= MAX_WARNINGS) {
+      testActive = false;
+      document.removeEventListener("visibilitychange", handleVisibilityChange);
+      alert(`TEST TERMINATED: You switched tabs ${warningCount} times. Your test has been auto-submitted.`);
+      renderResults(); // Immediately end the test
+    } else {
+      alert(`WARNING (${warningCount}/${MAX_WARNINGS}): Do not switch tabs or minimize the window! The test will be terminated if you do this again.`);
+    }
+  }
+}
+
+function renderNameForm() {
+  app.innerHTML = `
+    <h1>MCQ Test</h1>
+    <form id="nameForm">
+      <label for="name">Enter your name:</label><br>
+      <input type="text" id="name" name="name" required style="padding:8px; margin:16px 0; width:80%"><br>
+      
+      <label for="subject">Select Subject:</label><br>
+      <select id="subject" name="subject" required style="padding:8px; margin:10px 0 20px; width:80%">
+        <option value="">-- Select a subject --</option>
+        <option value="Chemistry">Chemistry</option>
+        <option value="Biology">Biology</option>
+        <option value="Physics">Physics</option>
+        <option value="History">History</option>
+        <option value="Geography">Geography</option>
+        <option value="Political Science">Political Science</option>
+        <option value="Economics">Economics</option>
+      </select><br>
+      
+>>>>>>> 4215df3 (updated)
       <button type="submit">Start Test</button>
     </form>
   `;
   document.getElementById("nameForm").onsubmit = function(e) {
     e.preventDefault();
     userName = document.getElementById("name").value.trim();
+<<<<<<< HEAD
     if (userName) {
       current = 0;
       userAnswers = [];
+=======
+    const selectedSubject = document.getElementById("subject").value;
+    if (userName && selectedSubject) {
+      current = 0;
+      userAnswers = [];
+      currentSubject = selectedSubject;
+
+      // --- Start Test & Protection ---
+      warningCount = 0;
+      testActive = true;
+      document.addEventListener("visibilitychange", handleVisibilityChange);
+      
+>>>>>>> 4215df3 (updated)
       renderQuestion();
     }
   };
 }
 
 function renderQuestion() {
+<<<<<<< HEAD
   const q = questions[current];
   app.innerHTML = `
     <h2>Question ${current + 1} of ${questions.length}</h2>
     <h3>${q.subject}</h3>
+=======
+  const subjectQuestions = questions.filter(q => q.subject === currentSubject);
+  if (current >= subjectQuestions.length) {
+    renderResults();
+    return;
+  }
+  
+  const q = subjectQuestions[current];
+  app.innerHTML = `
+    <h2>${currentSubject} - Question ${current + 1} of ${subjectQuestions.length}</h2>
+>>>>>>> 4215df3 (updated)
     <div style="margin: 12px 0 24px 0; font-size:1.1rem;">${q.text}</div>
     <div class="options">
       ${q.options.map((opt, i) => `
@@ -108,6 +290,7 @@ function renderQuestion() {
         </label>
       `).join('')}
     </div>
+<<<<<<< HEAD
     <button id="nextBtn" ${typeof userAnswers[current] === 'undefined' ? 'disabled' : ''}>${current === questions.length - 1 ? 'Finish' : 'Next'}</button>
   `;
   document.querySelectorAll('input[name="option"]').forEach(input => {
@@ -164,8 +347,87 @@ function renderResults() {
       </table>
     `).join('')}
     <button onclick="location.reload()">Restart</button>
+=======
+    <div style="margin-top:20px;">
+      ${current > 0 ? '<button id="prevBtn" style="margin-right:10px;">Previous</button>' : ''}
+      <button id="nextBtn" ${typeof userAnswers[current] === 'undefined' ? 'disabled' : ''}>
+        ${current === subjectQuestions.length - 1 ? 'Finish' : 'Next'}
+      </button>
+    </div>
+  `;
+  
+  document.querySelectorAll('input[name="option"]').forEach(input => {
+    input.onchange = function() {
+      userAnswers[current] = parseInt(this.value);
+      document.getElementById("nextBtn").disabled = false;
+    };
+  });
+  
+  document.getElementById("nextBtn").onclick = function() {
+    if (current < subjectQuestions.length - 1) {
+      current++;
+      renderQuestion();
+    } else {
+      renderResults();
+    }
+  };
+  
+  if (current > 0) {
+    document.getElementById("prevBtn").onclick = function() {
+      current--;
+      renderQuestion();
+    };
+  }
+}
+
+function renderResults() {
+  // --- Stop Protection ---
+  testActive = false;
+  document.removeEventListener("visibilitychange", handleVisibilityChange);
+
+  const subjectQuestions = questions.filter(q => q.subject === currentSubject);
+  
+  // Only consider answers for the current subject
+  const subjectAnswers = userAnswers.slice(0, subjectQuestions.length);
+  
+  const results = subjectQuestions.map((q, i) => {
+    // Check if the answer exists (if auto-submitted due to cheating, some might be undefined)
+    const answerIndex = subjectAnswers[i];
+    const isCorrect = answerIndex === q.answer;
+    
+    return {
+      question: q.text,
+      userAnswer: answerIndex !== undefined ? q.options[answerIndex] : "Not answered",
+      correctAnswer: q.options[q.answer],
+      isCorrect: isCorrect
+    };
+  });
+
+  const correctCount = results.filter(r => r.isCorrect).length;
+  const score = Math.round((correctCount / subjectQuestions.length) * 100);
+
+  app.innerHTML = `
+    <h2>Results for ${userName} - ${currentSubject}</h2>
+    <div class="score">Score: ${correctCount} out of ${subjectQuestions.length} (${score}%)</div>
+    
+    <div class="results">
+      ${results.map((r, i) => `
+        <div class="result-item ${r.isCorrect ? 'correct' : 'incorrect'}">
+          <div class="question">Q${i + 1}. ${r.question}</div>
+          <div>Your answer: ${r.userAnswer}</div>
+          ${!r.isCorrect ? `<div>Correct answer: ${r.correctAnswer}</div>` : ''}
+        </div>
+      `).join('')}
+    </div>
+    
+    <button onclick="location.reload()">Take Another Test</button>
+>>>>>>> 4215df3 (updated)
   `;
 }
 
 // Start the app
+<<<<<<< HEAD
 renderNameForm();
+=======
+renderNameForm();
+>>>>>>> 4215df3 (updated)
